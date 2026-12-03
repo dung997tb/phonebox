@@ -1,32 +1,32 @@
-<p align="center"><img src="agent/PhoneBox.Agent/phonebox.ico" width="72" alt="Biểu tượng PhoneBox"></p>
+<p align="center"><img src="../agent/PhoneBox.Agent/phonebox.ico" width="72" alt="Biểu tượng PhoneBox"></p>
 
 <h1 align="center">PhoneBox</h1>
 
 <p align="center">
-  <b>English</b> ·
-  <a href="docs/README.tr.md">Türkçe</a> ·
-  <a href="docs/README.de.md">Deutsch</a> ·
-  <a href="docs/README.fr.md">Français</a> ·
-  <a href="docs/README.es.md">Español</a> ·
-  <a href="docs/README.it.md">Italiano</a> ·
-  <a href="docs/README.pt.md">Português</a> ·
-  <a href="docs/README.pt-BR.md">Português (Brasil)</a> ·
-  <a href="docs/README.ro.md">Română</a> ·
-  <a href="docs/README.nl.md">Nederlands</a> ·
-  <a href="docs/README.pl.md">Polski</a> ·
-  <a href="docs/README.ru.md">Русский</a> ·
-  <a href="docs/README.el.md">Ελληνικά</a> ·
-  <a href="docs/README.vi.md">Tiếng Việt</a> ·
-  <a href="docs/README.zh.md">中文 (简体)</a> ·
-  <a href="docs/README.ja.md">日本語</a> ·
-  <a href="docs/README.ko.md">한국어</a> ·
-  <a href="docs/README.id.md">Bahasa Indonesia</a> ·
-  <a href="docs/README.th.md">ไทย</a> ·
-  <a href="docs/README.uk.md">Українська</a> ·
-  <a href="docs/README.hi.md">हिन्दी</a> ·
-  <a href="docs/README.cs.md">Čeština</a> ·
-  <a href="docs/README.ar.md">العربية</a> ·
-  <a href="docs/README.zh-Hant.md">中文（繁體）</a>
+  <a href="../README.md">English</a> ·
+  <a href="README.tr.md">Türkçe</a> ·
+  <a href="README.de.md">Deutsch</a> ·
+  <a href="README.fr.md">Français</a> ·
+  <a href="README.es.md">Español</a> ·
+  <a href="README.it.md">Italiano</a> ·
+  <a href="README.pt.md">Português</a> ·
+  <a href="README.pt-BR.md">Português (Brasil)</a> ·
+  <a href="README.ro.md">Română</a> ·
+  <a href="README.nl.md">Nederlands</a> ·
+  <a href="README.pl.md">Polski</a> ·
+  <a href="README.ru.md">Русский</a> ·
+  <a href="README.el.md">Ελληνικά</a> ·
+  <b>Tiếng Việt</b> ·
+  <a href="README.zh.md">中文 (简体)</a> ·
+  <a href="README.ja.md">日本語</a> ·
+  <a href="README.ko.md">한국어</a> ·
+  <a href="README.id.md">Bahasa Indonesia</a> ·
+  <a href="README.th.md">ไทย</a> ·
+  <a href="README.uk.md">Українська</a> ·
+  <a href="README.hi.md">हिन्दी</a> ·
+  <a href="README.cs.md">Čeština</a> ·
+  <a href="README.ar.md">العربية</a> ·
+  <a href="README.zh-Hant.md">中文（繁體）</a>
 </p>
 
 <p align="center"><b>Biến một chiếc điện thoại Android cũ thành bảng điều khiển để bàn cho máy tính của bạn.</b><br>
